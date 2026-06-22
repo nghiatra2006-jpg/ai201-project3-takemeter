@@ -119,10 +119,9 @@ Respond with ONLY the label: analysis, hot_take, or reaction.
 
 | Label | Precision | Recall | F1 |
 |---|---|---|---|
-| analysis | TBD | TBD | TBD |
-| hot_take | TBD | TBD | TBD |
-| reaction | TBD | TBD | TBD |
-*(Check your Colab output for Section 5 to fill out these Groq metrics!)*
+| analysis | 0.58 | 1.00 | 0.73 |
+| hot_take | 1.00 | 0.36 | 0.53 |
+| reaction | 0.90 | 0.82 | 0.86 |
 
 ### Confusion Matrix (Fine-Tuned Model)
 
@@ -155,9 +154,9 @@ Respond with ONLY the label: analysis, hot_take, or reaction.
 
 | Post (truncated) | True Label | Predicted | Confidence | Notes |
 |---|---|---|---|---|
-| (Check your Colab output) | TBD | TBD | TBD | TBD |
-| (Check your Colab output) | TBD | TBD | TBD | TBD |
-| (Check your Colab output) | TBD | TBD | TBD | TBD |
+| "The face of the league in the 2040s was born sometime during Wemby's rookie season. LeBron was born..." | hot_take | analysis | 0.37 | Over-predicted `analysis` due to length/structure. |
+| "[Charania] The Oklahoma City Thunder are finalizing a trade to send guard Aaron Wiggins to the At..." | reaction | analysis | 0.40 | Completely missed the standard format of a news/reaction post. |
+| "Trae Young says he regrets not playing through injury in the 2021 ECF: If what I know now I wou..." | reaction | hot_take | 0.34 | Confused an emotional regret/reaction for an unsubstantiated hot take. |
 
 ### Reflection: What the Model Learned vs. What I Intended
 
